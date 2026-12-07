@@ -1,0 +1,201 @@
+VER 3 000000000000002B " " "134400"
+#showtooltip Black War Tiger
+/cancelaura Mana Shield
+/cancelaura Alliance Flag
+/cancelaura Horde Flag
+/cancelaura Darkspear Islands Flag
+/cancelaura Slow Fall
+/cast Black War Tiger
+END
+VER 3 0000000000000003 " " "134400"
+#showtooltip Polymorph
+/cast [nomod] Polymorph
+/cast [mod:ctrl, @focus] Polymorph
+/cast [mod:shift, @mouseover] Polymorph
+END
+VER 3 0000000000000004 " " "134400"
+#showtooltip Frostbolt(Rank 1)
+/cancelaura Slow Fall
+/cast [nomod] Frostbolt(Rank 1)
+/cast [mod:ctrl, @focus] Frostbolt(Rank 1)
+/cast [mod:shift, @mouseover] Frostbolt(Rank 1)
+END
+VER 3 0000000000000002 " " "134400"
+#showtooltip Conjure Water
+/cast [nomod] Conjured Crystal Water
+/cast [nomod] Conjured Sweet Roll
+/cast [mod: ctrl] Conjure Water
+/cast [mod:shift] Conjure Food
+END
+VER 3 0000000000000005 " " "134400"
+#showtooltip Frostbolt
+/cast [nomod] Frostbolt
+/cast [mod:cmd] Arcane Intellect(Rank 1)
+END
+VER 3 0000000000000006 " " "134400"
+#showtooltip Fireball
+/cast Fireball
+END
+VER 3 0000000000000007 " " "134400"
+#showtooltip Arcane Missiles
+/cast [nomod, nochanneling:Arcane Missiles] Arcane Missiles
+/cast [mod:cmd] Dampen Magic(Rank 1)
+END
+VER 3 0000000000000008 " " "134400"
+#showtooltip Fire blast
+/cast [nomod] Fire blast
+END
+VER 3 0000000000000009 " " "134400"
+#showtooltip Shoot
+/cast [nomod] !Shoot
+/cast [mod:ctrl, @focus] !Shoot
+END
+VER 3 000000000000000A " " "134400"
+#showtooltip Arcane Intellect
+/cast Arcane Intellect
+END
+VER 3 000000000000000B " " "134400"
+#showtooltip Arcane Explosion
+/cast [nomod] Arcane Explosion
+/cast [mod:cmd] Arcane Explosion(Rank 1)
+END
+VER 3 000000000000000C " " "134400"
+#showtooltip Flamestrike
+/cast Flamestrike
+END
+VER 3 000000000000000E " " "134400"
+#showtooltip Dampen Magic
+/cast Dampen Magic
+END
+VER 3 000000000000000F " " "134400"
+#showtooltip Amplify Magic
+/cast Amplify Magic
+END
+VER 3 0000000000000010 " " "134400"
+#showtooltip Ice Armor
+/cast Ice Armor
+END
+VER 3 0000000000000011 " " "134400"
+#showtooltip Mage Armor
+/cast Mage Armor
+END
+VER 3 0000000000000013 " " "134400"
+#showtooltip Counterspell
+/cancelaura Ice Block
+/stopcasting
+/cast [nomod] Counterspell
+/cast [mod:ctrl, @focus] Counterspell
+/cast [mod:shift, @mouseover] Counterspell
+END
+VER 3 0000000000000014 " " "134400"
+#showtooltip Ice Lance
+/cancelaura Ice Block
+/cast [nomod] Ice Lance
+/cast [mod:cmd] Frost Armor(Rank 1)
+END
+VER 3 0000000000000015 " " "134400"
+#showtooltip Scorch
+/cast Scorch
+END
+VER 3 0000000000000016 " " "134400"
+#showtooltip Blizzard
+/cast [nomod] Blizzard
+/cast [mod:ctrl] Blizzard(Rank 1)
+END
+VER 3 0000000000000017 " " "134400"
+#showtooltip Cone of Cold
+/cast [nomod] Cone of Cold
+/cast [mod:ctrl] Cone of Cold(Rank 1)
+/cast [mod:shift] Cone of Cold(Rank 1)
+END
+VER 3 0000000000000018 " " "134400"
+#showtooltip
+/use 14
+END
+VER 3 000000000000001A " " "134400"
+#showtooltip Ice Block
+/stopcasting
+/cast !Ice Block
+END
+VER 3 000000000000001B " " "134400"
+#showtooltip
+/use 13
+END
+VER 3 000000000000001C " " "134400"
+#showtooltip Ice Barrier
+/cast [nomod] Ice Barrier
+/cast [mod:shift] Ice Barrier(Rank 1)
+/cast [mod:alt] Mana Shield(Rank 1)
+END
+VER 3 000000000000001D " " "134400"
+#showtooltip Swift Mistsaber
+/cancelaura Mana Shield
+/cancelaura Alliance Flag
+/cancelaura Horde Flag
+/cancelaura Darkspear Islands Flag
+/cast Swift Mistsaber
+END
+VER 3 0000000000000020 " " "134400"
+#showtooltip Fire Ward
+/cast Fire Ward
+END
+VER 3 000000000000001E " " "134400"
+#showtooltip Frostfire Bolt
+/cast Frostfire Bolt
+END
+VER 3 000000000000001F " " "134400"
+#showtooltip Mana Shield
+/cast Mana Shield
+END
+VER 3 0000000000000021 " " "134400"
+#showtooltip Frost Ward
+/cast Frost Ward
+END
+VER 3 0000000000000023 " " "134400"
+#showtooltip Remove Lesser Curse
+/cast [@mouseover] Remove Lesser Curse
+END
+VER 3 0000000000000025 " " "134104"
+#showtooltip Mana Jade
+/cast Conjure Mana Jade
+END
+VER 3 0000000000000026 " " "134116"
+#showtooltip Mana Citrine
+/cast Conjure Mana Citrine
+END
+VER 3 0000000000000024 " " "134128"
+#showtooltip Mana Ruby
+/use Mana Ruby
+/use Mana Citrine
+/use Mana Jade
+/use Mana Agate
+END
+VER 3 0000000000000027 " " "134104"
+#showtooltip Mana Agate
+/cast Conjure Mana Agate
+END
+VER 3 0000000000000029 " " "134400"
+#showtooltip [known: Arcane Blast] Arcane Blast; Frost Nova(Rank 1)
+/cast [known: Arcane Blast] Arcane Blast; Frost Nova(Rank 1)
+END
+VER 3 000000000000002A " " "INV_Misc_QuestionMark"
+#showtooltip Swift Frostsaber
+/cancelaura Mana Shield
+/cancelaura Alliance Flag
+/cancelaura Horde Flag
+/cancelaura Darkspear Islands Flag
+/cancelaura Slow Fall
+/cast Swift Frostsaber
+END
+VER 3 0000000000000019 "Console Commands" "8188276"
+/console showInGameNavigation 1
+/console minimapTrackingShowAll 1
+/console outlineModeShowLootEffectWhenDisabled 1
+END
+VER 3 0000000000000001 "focus" "303868"
+/focus [@mouseover]
+END
+VER 3 0000000000000022 "self" "134400"
+#showtooltip Remove Lesser Curse
+/cast [@player] Remove Lesser Curse
+END
