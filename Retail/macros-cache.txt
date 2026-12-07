@@ -253,7 +253,7 @@ VER 3 00000000000000A6 " " "134400"
 END
 VER 3 00000000000000A7 " " "134400"
 #showtooltip Zovaal's Soul Eater
-/cast Scourgebound Vanquisher
+/cast Zovaal's Soul Eater
 /cancelaura Alliance Flag
 /cancelaura Horde Flag
 /cancelaura Netherstorm Flag
@@ -474,6 +474,10 @@ VER 3 000000000000010D " " "INV_Misc_QuestionMark"
 #showtooltip [@cursor,known:Ice Wall] Ice Wall; [known:Frost Bomb] Frost Bomb; [known:Ray of Frost] Ray of Frost
 /cast [@cursor,known:Ice Wall] Ice Wall; [known:Frost Bomb] Frost Bomb; [known:Ray of Frost] Ray of Frost
 END
+VER 3 00000000000000D3 "1" "134400"
+#showtooltip Shadowstep
+/cast [@party1] Shadowstep
+END
 VER 3 00000000000000FF "1" "INV_Misc_QuestionMark"
 #showtooltip Remove Curse
 /cast [@party1] Remove Curse
@@ -491,14 +495,6 @@ VER 3 00000000000000E2 "1" "134400"
 #showtooltip Holy Word: Chastise
 /cast [@arena1] Holy Word: Chastise
 END
-VER 3 00000000000000D3 "1" "134400"
-#showtooltip Shadowstep
-/cast [@party1] Shadowstep
-END
-VER 3 00000000000000DD "2" "134400"
-#showtooltip Purify
-/cast [@party2] Purify
-END
 VER 3 00000000000000D4 "2" "134400"
 #showtooltip Shadowstep
 /cast [@party2] Shadowstep
@@ -515,6 +511,10 @@ END
 VER 3 00000000000000E3 "2" "134400"
 #showtooltip Holy Word: Chastise
 /cast [@arena2] Holy Word: Chastise
+END
+VER 3 00000000000000DD "2" "134400"
+#showtooltip Purify
+/cast [@party2] Purify
 END
 VER 3 00000000000000CD "3" "134400"
 #showtooltip Counterspell
