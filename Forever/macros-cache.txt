@@ -123,12 +123,12 @@ VER 3 000000000000001C " " "134400"
 /cast [mod:alt] Mana Shield(Rank 1)
 END
 VER 3 000000000000001D " " "134400"
-#showtooltip Swift Mistsaber
+#showtooltip Swift Frostsaber
 /cancelaura Mana Shield
 /cancelaura Alliance Flag
 /cancelaura Horde Flag
 /cancelaura Darkspear Islands Flag
-/cast Swift Mistsaber
+/cast Swift Frostsaber
 END
 VER 3 0000000000000020 " " "134400"
 #showtooltip Fire Ward
@@ -174,13 +174,13 @@ VER 3 0000000000000029 " " "134400"
 /cast [known: Arcane Blast] Arcane Blast; Frost Nova(Rank 1)
 END
 VER 3 000000000000002A " " "INV_Misc_QuestionMark"
-#showtooltip Swift Frostsaber
+#showtooltip Swift Mistsaber
 /cancelaura Mana Shield
 /cancelaura Alliance Flag
 /cancelaura Horde Flag
 /cancelaura Darkspear Islands Flag
 /cancelaura Slow Fall
-/cast Swift Frostsaber
+/cast Swift Mistsaber
 END
 VER 3 000000000000002B " " "134400"
 #showtooltip Black War Tiger
