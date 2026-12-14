@@ -1,6 +1,6 @@
-VER 3 0000000000000023 " " "134400"
-#showtooltip Remove Lesser Curse
-/cast [@mouseover] Remove Lesser Curse
+VER 3 000000000000002C " " "134400"
+#showtooltip Frost Nova
+/cast Frost Nova(Rank 1)
 END
 VER 3 0000000000000003 " " "134400"
 #showtooltip Polymorph
@@ -29,7 +29,8 @@ VER 3 0000000000000005 " " "134400"
 END
 VER 3 0000000000000006 " " "134400"
 #showtooltip Fireball
-/cast Fireball
+/cast [nomod] Fireball
+/cast [mod:ctrl] Fireball(Rank 1)
 END
 VER 3 0000000000000007 " " "134400"
 #showtooltip Arcane Missiles
@@ -104,7 +105,7 @@ VER 3 0000000000000017 " " "134400"
 /cast [mod:shift] Cone of Cold(Rank 1)
 END
 VER 3 0000000000000018 " " "134400"
-#showtooltip
+#showtooltip 14
 /use 14
 END
 VER 3 000000000000001A " " "134400"
@@ -113,7 +114,9 @@ VER 3 000000000000001A " " "134400"
 /cast !Ice Block
 END
 VER 3 000000000000001B " " "134400"
-#showtooltip
+#showtooltip 13
+/use Combustion
+/use Arcane Power
 /use 13
 END
 VER 3 000000000000001C " " "134400"
@@ -123,12 +126,12 @@ VER 3 000000000000001C " " "134400"
 /cast [mod:alt] Mana Shield(Rank 1)
 END
 VER 3 000000000000001D " " "134400"
-#showtooltip Swift Mistsaber
+#showtooltip Swift Frostsaber
 /cancelaura Mana Shield
 /cancelaura Alliance Flag
 /cancelaura Horde Flag
 /cancelaura Darkspear Islands Flag
-/cast Swift Mistsaber
+/cast Swift Frostsaber
 END
 VER 3 0000000000000020 " " "134400"
 #showtooltip Fire Ward
@@ -146,9 +149,9 @@ VER 3 0000000000000021 " " "134400"
 #showtooltip Frost Ward
 /cast Frost Ward
 END
-VER 3 000000000000002C " " "134400"
-#showtooltip Frost Nova(Rank 1)
-/cast Frost Nova(Rank 1)
+VER 3 0000000000000023 " " "134400"
+#showtooltip Remove Lesser Curse
+/cast [@mouseover] Remove Lesser Curse
 END
 VER 3 0000000000000025 " " "134104"
 #showtooltip Mana Jade
@@ -174,13 +177,13 @@ VER 3 0000000000000029 " " "134400"
 /cast [known: Arcane Blast] Arcane Blast; Frost Nova(Rank 1)
 END
 VER 3 000000000000002A " " "INV_Misc_QuestionMark"
-#showtooltip Swift Frostsaber
+#showtooltip Swift Mistsaber
 /cancelaura Mana Shield
 /cancelaura Alliance Flag
 /cancelaura Horde Flag
 /cancelaura Darkspear Islands Flag
 /cancelaura Slow Fall
-/cast Swift Frostsaber
+/cast Swift Mistsaber
 END
 VER 3 000000000000002B " " "134400"
 #showtooltip Black War Tiger
