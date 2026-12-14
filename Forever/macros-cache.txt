@@ -1,7 +1,6 @@
-VER 3 000000000000002C " " "134400"
-#showtooltip Frost Nova(Rank 1)
-/cast [nomod] Frost Nova(Rank 1)
-/cast [mod:shift] Conjured Sweet Roll
+VER 3 0000000000000023 " " "134400"
+#showtooltip Remove Lesser Curse
+/cast [@mouseover] Remove Lesser Curse
 END
 VER 3 0000000000000003 " " "134400"
 #showtooltip Polymorph
@@ -102,7 +101,7 @@ VER 3 0000000000000017 " " "134400"
 #showtooltip Cone of Cold
 /cast [nomod] Cone of Cold
 /cast [mod:ctrl] Cone of Cold(Rank 1)
-/cast [mod:shift] Conjured Crystal Water
+/cast [mod:shift] Cone of Cold(Rank 1)
 END
 VER 3 0000000000000018 " " "134400"
 #showtooltip
@@ -147,9 +146,9 @@ VER 3 0000000000000021 " " "134400"
 #showtooltip Frost Ward
 /cast Frost Ward
 END
-VER 3 0000000000000023 " " "134400"
-#showtooltip Remove Lesser Curse
-/cast [@mouseover] Remove Lesser Curse
+VER 3 000000000000002C " " "134400"
+#showtooltip Frost Nova(Rank 1)
+/cast Frost Nova(Rank 1)
 END
 VER 3 0000000000000025 " " "134104"
 #showtooltip Mana Jade
