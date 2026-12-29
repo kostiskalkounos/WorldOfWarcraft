@@ -1,6 +1,6 @@
-VER 3 000000000000010D " " "INV_Misc_QuestionMark"
-#showtooltip [@cursor,known:Ice Wall] Ice Wall; [known:Frost Bomb] Frost Bomb; [known:Ray of Frost] Ray of Frost
-/cast [@cursor,known:Ice Wall] Ice Wall; [known:Frost Bomb] Frost Bomb; [known:Ray of Frost] Ray of Frost
+VER 3 0000000000000070 " " "INV_MISC_QUESTIONMARK"
+#showtooltip Fire Blast
+/cast [@focus] Fire Blast
 END
 VER 3 000000000000000F " " "INV_MISC_QUESTIONMARK"
 #showtooltip Arcane Barrage
@@ -138,9 +138,9 @@ VER 3 00000000000000F2 " " "INV_Misc_QuestionMark"
 #showtooltip Blind
 /cast [known: Shadowy Duel] Shadowy Duel ; [@focus] Garrote
 END
-VER 3 0000000000000070 " " "INV_MISC_QUESTIONMARK"
-#showtooltip Fire Blast
-/cast [@focus] Fire Blast
+VER 3 000000000000010D " " "INV_Misc_QuestionMark"
+#showtooltip [@cursor,known:Ice Wall] Ice Wall; [known:Frost Bomb] Frost Bomb; [known:Ray of Frost] Ray of Frost
+/cast [@cursor,known:Ice Wall] Ice Wall; [known:Frost Bomb] Frost Bomb; [known:Ray of Frost] Ray of Frost
 END
 VER 3 0000000000000093 " " "134400"
 #showtooltip Ray of Frost
@@ -475,6 +475,10 @@ VER 3 0000000000000115 " " "134400"
 #showtooltip Purify
 /cast [mod: cmd, @player] Purify; Purify
 END
+VER 3 00000000000000E2 "1" "134400"
+#showtooltip Holy Word: Chastise
+/cast [@arena1] Holy Word: Chastise
+END
 VER 3 00000000000000CB "1" "134400"
 #showtooltip Counterspell
 /stopcasting
@@ -496,18 +500,9 @@ VER 3 000000000000010F "1" "134400"
 #showtooltip Polymorph(Sheep)
 /cast [@arena1] Polymorph(Sheep)
 END
-VER 3 00000000000000E2 "1" "134400"
-#showtooltip Holy Word: Chastise
-/cast [@arena1] Holy Word: Chastise
-END
 VER 3 00000000000000D3 "1" "134400"
 #showtooltip Shadowstep
 /cast [@party1] Shadowstep
-END
-VER 3 00000000000000CC "2" "134400"
-#showtooltip Counterspell
-/stopcasting
-/cast [@arena2] Counterspell
 END
 VER 3 0000000000000113 "2" "134400"
 #showtooltip Mind Control
@@ -528,6 +523,11 @@ END
 VER 3 0000000000000110 "2" "134400"
 #showtooltip Polymorph(Sheep)
 /cast [@arena2] Polymorph(Sheep)
+END
+VER 3 00000000000000CC "2" "134400"
+#showtooltip Counterspell
+/stopcasting
+/cast [@arena2] Counterspell
 END
 VER 3 00000000000000CA "2" "134400"
 #showtooltip Remove Curse

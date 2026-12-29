@@ -1,6 +1,6 @@
-VER 3 000000000000002C " " "134400"
-#showtooltip Frost Nova
-/cast Frost Nova(Rank 1)
+VER 3 0000000000000023 " " "134400"
+#showtooltip Remove Lesser Curse
+/cast [@mouseover] Remove Lesser Curse
 END
 VER 3 0000000000000003 " " "134400"
 #showtooltip Polymorph
@@ -31,6 +31,7 @@ VER 3 0000000000000006 " " "134400"
 #showtooltip Fireball
 /cast [nomod] Fireball
 /cast [mod:ctrl] Fireball(Rank 1)
+/cast [mod:cmd] Arcane Explosion(Rank 1)
 END
 VER 3 0000000000000007 " " "134400"
 #showtooltip Arcane Missiles
@@ -39,7 +40,7 @@ VER 3 0000000000000007 " " "134400"
 END
 VER 3 0000000000000008 " " "134400"
 #showtooltip Fire blast
-/cast [nomod] Fire blast
+/cast [mod:cmd] Arcane Explosion(Rank 1); Fire blast
 END
 VER 3 0000000000000009 " " "134400"
 #showtooltip Shoot
@@ -52,8 +53,7 @@ VER 3 000000000000000A " " "134400"
 END
 VER 3 000000000000000B " " "134400"
 #showtooltip Arcane Explosion
-/cast [nomod] Arcane Explosion
-/cast [mod:cmd] Arcane Explosion(Rank 1)
+/cast Arcane Explosion
 END
 VER 3 000000000000000C " " "134400"
 #showtooltip Flamestrike
@@ -149,9 +149,9 @@ VER 3 0000000000000021 " " "134400"
 #showtooltip Frost Ward
 /cast Frost Ward
 END
-VER 3 0000000000000023 " " "134400"
-#showtooltip Remove Lesser Curse
-/cast [@mouseover] Remove Lesser Curse
+VER 3 000000000000002C " " "134400"
+#showtooltip Frost Nova
+/cast Frost Nova(Rank 1)
 END
 VER 3 0000000000000025 " " "134104"
 #showtooltip Mana Jade
